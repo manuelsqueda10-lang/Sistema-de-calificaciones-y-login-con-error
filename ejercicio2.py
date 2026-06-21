@@ -1,0 +1,50 @@
+#condicon multiple y anidada
+
+# elif (else if) - agrega ramas intermedias
+
+#Clasificador de  calificaciones 
+
+nota =  float(input("calificacion "))
+
+if nota < 0 or nota > 10:
+    print("Calificacion invalida")
+elif nota >= 9.0:
+    letra = "A - Excelente"
+elif nota >= 8.0:
+    letra = "B Bien"
+elif nota >= 7.0:
+    letra = "C - Suficiente"
+elif nota >= 6.0:
+    letra = "D - Aprobado minimo"
+else:
+    letra = "F - Reprobado"
+
+if 0 <= nota <= 10:
+    print(f"Nota: {nota:.1f} -> {letra}")
+
+#Tu turno: Agrega  un mensaje que diga cuántos puntos le faltan para subir de letra.
+#  Por ejemplo, si obtuvo 7.2 (letra C), necesita 0.8 puntos para llegar a la B.
+
+if nota >= 9.0:
+    print(" A - excelente")
+elif nota >= 8.0:
+    faltante = 9.0 - nota
+    print(f"Faltante {faltante:.1f} puntos que te faltan para llegar a A")
+elif nota >= 7.0:
+    faltante = 8.0 - nota
+    print(f"Faltante {faltante:.1f} puntos que te faltan para llegar a b")
+elif nota >= 6.0:
+    faltante = 7.0 - nota
+    print(f"Faltante {faltante:.1f} puntos que te faltan para llegar a c")
+else:
+    faltante = 6.0 - nota
+    print(f"Te faltan {faltante:.1f} puntos para llegar a la D (Aprobado mínimo).")
+
+#login 
+"""
+año = int(input("Ingresa un año: "))
+
+if (año % 4 == 0 and año % 100 != 0) or (año % 400 == 0):
+    print(f"{año} ES un año bisiesto ✅")
+else:
+    print(f"{año} NO es un año bisiesto ❌")"""
